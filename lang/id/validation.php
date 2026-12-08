@@ -1,0 +1,60 @@
+<?php
+
+// BAB 6 (Tugas 2): pesan error validasi dalam Bahasa Indonesia.
+// Aktif karena APP_LOCALE=id di file .env
+return [
+    'accepted'  => ':Attribute harus disetujui.',
+    'array'     => ':Attribute harus berupa daftar.',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'date'      => ':Attribute bukan tanggal yang valid.',
+    'email'     => ':Attribute harus berupa alamat email yang valid.',
+    'exists'    => ':Attribute yang dipilih tidak valid.',
+    'file'      => ':Attribute harus berupa file.',
+    'image'     => ':Attribute harus berupa gambar.',
+    'in'        => ':Attribute yang dipilih tidak valid.',
+    'integer'   => ':Attribute harus berupa angka bulat.',
+    'numeric'   => ':Attribute harus berupa angka.',
+    'max'       => [
+        'array'   => ':Attribute maksimal berisi :max item.',
+        'file'    => ':Attribute maksimal :max kilobyte.',
+        'numeric' => ':Attribute maksimal :max.',
+        'string'  => ':Attribute maksimal :max karakter.',
+    ],
+    'mimes'     => ':Attribute harus berupa file bertipe: :values.',
+    'min'       => [
+        'array'   => ':Attribute minimal berisi :min item.',
+        'file'    => ':Attribute minimal :min kilobyte.',
+        'numeric' => ':Attribute minimal :min.',
+        'string'  => ':Attribute minimal :min karakter.',
+    ],
+    'required'  => ':Attribute wajib diisi.',
+    'string'    => ':Attribute harus berupa teks.',
+    'unique'    => ':Attribute sudah terdaftar.',
+    'uploaded'  => ':Attribute gagal diunggah.',
+
+    // Nama field yang lebih ramah dibaca
+    'attributes' => [
+        'name'         => 'nama',
+        'email'        => 'email',
+        'password'     => 'password',
+        'phone'        => 'nomor HP',
+        'note'         => 'catatan',
+        'document'     => 'file KTP',
+        'brand_id'     => 'merek',
+        'year'         => 'tahun',
+        'price'        => 'harga',
+        'mileage'      => 'kilometer',
+        'transmission' => 'transmisi',
+        'fuel'         => 'bahan bakar',
+        'color'        => 'warna',
+        'description'  => 'deskripsi',
+        'status'       => 'status',
+        'listed_at'    => 'tanggal mulai dijual',
+        'photo'        => 'foto utama',
+        'photos'       => 'foto galeri',
+        'photos.*'     => 'foto galeri',
+        'caption'      => 'keterangan',
+        'file'         => 'file Excel',
+        'role'         => 'peran',
+    ],
+];
