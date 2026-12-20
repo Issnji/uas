@@ -34,4 +34,5 @@
     </table>
 </div>
 <div class="mt-3">{{ $brands->links() }}</div>
+@include('partials.flash')
 @endsection

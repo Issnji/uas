@@ -48,7 +48,7 @@ Route::middleware(['auth', 'isBuyer'])->prefix('saya')->name('buyer.')->group(fu
 // ===== 3. Sisi ADMIN =====
 Route::middleware(['auth', 'isAdmin'])->prefix('admin')->name('admin.')->group(function () {
     Route::get('/', [Admin\DashboardController::class, 'index'])->name('dashboard');
-    Route::get('/admin/orders/export', [Admin\OrderController::class, 'export'])->name('admin.orders.export');
+
     Route::resource('brands', Admin\BrandController::class)->except('show');
 
     // Rute khusus diletakkan SEBELUM resource agar tidak tertangkap {car}
@@ -57,6 +57,8 @@ Route::middleware(['auth', 'isAdmin'])->prefix('admin')->name('admin.')->group(f
     Route::post('cars/{car}/photos', [Admin\CarController::class, 'storePhotos'])->name('cars.photos.store');
     Route::delete('photos/{photo}', [Admin\CarController::class, 'destroyPhoto'])->name('photos.destroy');
     Route::resource('cars', Admin\CarController::class)->except('show');
+
+    Route::get('/orders/export', [Admin\OrderController::class, 'export'])->name('orders.export');
 
     Route::get('orders', [Admin\OrderController::class, 'index'])->name('orders.index');
     Route::put('orders/{order}', [Admin\OrderController::class, 'update'])->name('orders.update');
